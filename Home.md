@@ -44,3 +44,28 @@ Week 3 Blog
        5. Experimenting with jQuery draggable and resizeable
 
 -----------------------------------------------------------------------------------------------------------------
+
+Week 5 Blog
+
+    I experimented with jQueryUI , javascript, CSS and Bootstrap in this week. I implemented the following experiments in this week:
+
+       1. Experimenting with jQueryUI Interactions 
+       2. Experimenting with geoLocation
+       3. Experimenting with a cursor listener
+       4. Experimenting with animations using CSS keyframes
+       5. Experimenting with a string generator in JS
+
+----------------------------------------------------------------------------------------------------------------
+
+<h3>Week 6 Blog</h3>
+<p>
+    I learned AngularJS this week. I implemented the following experiments this week:
+</p>
+<p><ul>
+       <li>1. Basics of AngularJS</li>
+       <li>2. Experimenting with filters in AngularJS</li>
+       <li>3. Experimenting with httprequest in AngularJS</li>
+       <li>4. Experimenting with tables in AngularJS</li>
+       <li>5. Experimenting with an application of AngularJS</li>
+    </ul></p>
+-----------------------------------------------------------------------------------------------------------------
