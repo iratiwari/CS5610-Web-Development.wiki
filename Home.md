@@ -12,10 +12,20 @@ Week 1 Blog
 
 Week 2 Blog
 
-
 I learned CSS in this week. I implemented the following experiments :
        1. Experiment on implementing columns
        2. Experimenting with Responsive Design
        3. Experimenting with Transparent Images
        4. Experimenting with Animations in CSS
        5. Experimenting with hover effect in CSS
+
+
+Week 3 Blog
+
+    I learned bootstrap this week. I implemented the following experiments :
+
+       1. Experimenting with Bootstrap
+       2. Experimenting with Banners
+       3. Experimenting with banner and tables
+       4. Experimenting with grids and icons
+       5. Experimenting with bootstrap carousel
