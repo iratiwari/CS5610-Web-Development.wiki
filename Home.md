@@ -12,7 +12,8 @@ Week 1 Blog
 -----------------------------------------------------------------------------------------------------------------
 Week 2 Blog
 
-I learned CSS in this week. I implemented the following experiments :
+    I learned CSS in this week. I implemented the following experiments :
+
        1. Experiment on implementing columns
        2. Experimenting with Responsive Design
        3. Experimenting with Transparent Images
