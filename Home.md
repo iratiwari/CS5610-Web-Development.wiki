@@ -47,7 +47,8 @@ Week 3 Blog
 
 Week 5 Blog
 
-    I experimented with jQueryUI , javascript, CSS and Bootstrap in this week. I implemented the following experiments in this week:
+I experimented with jQueryUI , javascript, CSS and Bootstrap in this week. 
+I implemented the following experiments in this week:
 
        1. Experimenting with jQueryUI Interactions 
        2. Experimenting with geoLocation
@@ -57,15 +58,14 @@ Week 5 Blog
 
 ----------------------------------------------------------------------------------------------------------------
 
-<h3>Week 6 Blog</h3>
-<p>
+Week 6 Blog
+
     I learned AngularJS this week. I implemented the following experiments this week:
-</p>
-<p><ul>
-       <li>1. Basics of AngularJS</li>
-       <li>2. Experimenting with filters in AngularJS</li>
-       <li>3. Experimenting with httprequest in AngularJS</li>
-       <li>4. Experimenting with tables in AngularJS</li>
-       <li>5. Experimenting with an application of AngularJS</li>
-    </ul></p>
+
+       1. Basics of AngularJS
+       2. Experimenting with filters in AngularJS
+       3. Experimenting with httprequest in AngularJS
+       4. Experimenting with tables in AngularJS
+       5. Experimenting with an application of AngularJS
+
 -----------------------------------------------------------------------------------------------------------------
