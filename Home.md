@@ -69,3 +69,13 @@ Week 6 Blog
        5. Experimenting with an application of AngularJS
 
 -----------------------------------------------------------------------------------------------------------------
+Week 7 Blog
+
+    I experimented with web API's this week. I implemented the following experiments this week:
+
+       1. Experimenting with Google Maps API
+       2. Experimenting with a weather API
+       3. Experimenting with a movies API
+       4. Experimenting with a Movies API , extended
+       5. Experimenting with a movies API with details
+---------------------------------------------------------------------------------------------------------------
