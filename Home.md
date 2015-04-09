@@ -47,8 +47,8 @@ Week 3 Blog
 
 Week 5 Blog
 
-I experimented with jQueryUI , javascript, CSS and Bootstrap in this week. 
-I implemented the following experiments in this week:
+     I experimented with jQueryUI , javascript, CSS and Bootstrap in this week. 
+     I implemented the following experiments in this week:
 
        1. Experimenting with jQueryUI Interactions 
        2. Experimenting with geoLocation
