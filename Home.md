@@ -79,3 +79,22 @@ Week 7 Blog
        4. Experimenting with a Movies API , extended
        5. Experimenting with a movies API with details
 ---------------------------------------------------------------------------------------------------------------
+Week 8 and 9 Blog
+
+    I experimented with ASP.NET. I did the experiments following professor Jose's video lectures.
+    I implemented the following experiments :
+
+       1. First page in ASP.NET
+       2. Embedding C# code in an ASP.NET page
+       3. Using dynamic loops in C#
+       4. Using dynamic tables in ASP.NET
+       5. Forms and input fields
+       6. Understanding Page Load
+       7. Use of a button and on click function
+       8. Use of a textbox and an event handler 
+       9. A simple calculator in ASP.NET
+       10. Parsing parameters from a query string
+       11. Demonstrating PostBack
+       12. Sessions in ASP.NET
+       13. A simple shopping cart demonstrating sessions
+-----------------------------------------------------------------------------------------------------------------
