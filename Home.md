@@ -15,6 +15,7 @@ In this experiment, I learned about forms and various input fields in HTML5. I l
 In this experiment, I learned about playing an audio or video file on a page in HTML5 using the tags for the same.
 
 5. Experimenting with a few more Html5 tags
+
 I learned about marking something important with the mark tag, indicating progress on a form using the progress bar. I also learned about inputting data for type password and about making a datalist in a form.
 -----------------------------------------------------------------------------------------------------------------
 Week 2 Blog
@@ -26,10 +27,8 @@ In this experiment, I learned about using CSS for style tags. I also learned abo
 2. Experimenting with Responsive Design
 In this experiment, I learned about using CSS for responsive design. I made different CSS styles based on the screen sizes.
 
-
 3. Experimenting with Transparent Images
 In this experiment I learned to make an image transparent using CSS.
-
 
 4. Experimenting with Animations in CSS
 In this experiment, I learned about using CSS for animating images, to change the background colour around an image and to rotate an image.
@@ -37,6 +36,7 @@ In this experiment, I learned about using CSS for animating images, to change th
 
 5. Experimenting with hover effect in CSS
 In this experiment, I learned about using CSS for an interesting hover effect.
+
 -----------------------------------------------------------------------------------------------------------------
 Week 3 Blog
 I learned bootstrap this week. I implemented the following experiments :
@@ -55,6 +55,7 @@ In this experiment, I learned about using the glyphicon class in bootstrap in or
 
 5. Experimenting with bootstrap carousel
 In this experiment, I learned about using the carousel class in bootstrap in order to switch between various images.
+
 -----------------------------------------------------------------------------------------------------------------
 Week 4 Blog
 I learned jQuery this week. I implemented the following experiments this week:
@@ -73,6 +74,7 @@ In this experiment, I experimented with jQuery manpiulating dimensions of boxes,
 
 5. Experimenting with jQuery draggable and resizeable
 In this experiment, I implemented jQuery interactions draggable and resizeable for 2 different images
+
 ---------------------------------------------------------------------------------------------------------------
 Week 5 Blog
 I experimented with jQueryUI , javascript, CSS and Bootstrap in this week. I implemented the following experiments in this week:
@@ -110,6 +112,7 @@ In this experiment I learned to implement tables using AngularJS. $http.get() re
 
 5. Experimenting with an application of AngularJS
 In This experiment I learned to make and save a module in AngularJS and create an alert for the same.
+
 -----------------------------------------------------------------------------------------------------------------
 Week 7 Blog
 I experimented with web API's this week. I implemented the following experiments this week:
@@ -171,6 +174,7 @@ In this experiment , clicking on the remember button in this page will remember 
 
 13. A simple shopping cart demonstrating sessions
 In this experiment, I learned to demonstrate sessions by displaying the values entered for a shopping cart.
+
 --------------------------------------------------------------------------------------------------------------
 Week 10 Blog
 I implemented eperiments for my project in this week. I implemented the following experiments :
